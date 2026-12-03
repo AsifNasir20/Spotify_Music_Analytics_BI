@@ -30,12 +30,9 @@ An interactive **Power BI dashboard** designed to analyze Spotify's Top 50 globa
 
 Developed as a hands-on learning project using online tutorials and educational resources to strengthen practical skills in Power BI, DAX, and interactive dashboard development.
 
-## 🔗 Portfolio
+## 📬 Connect with Me
 
-- 🌐 [Portfolio](https://asifnasir20.github.io/)
-
-## 👨‍💻 Author
-
-**Asif Hossain Nasir**
-
-🔗 [LinkedIn](https://www.linkedin.com/in/asif-hossain-nasir)
+- **Email:** [asifnasir606@gmail.com](mailto:asifnasir606@gmail.com)
+- **LinkedIn:** [Connect with me](https://www.linkedin.com/in/asif-hossain-nasir?utm_source=share_via&utm_content=profile&utm_medium=member_android)
+- **Portfolio:** [Asif Hossain Nasir](https://asifnasir20.github.io)
+- **GitHub:** [AsifNasir20](https://github.com/AsifNasir20)
